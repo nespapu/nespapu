@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Néstor 👋
 
-<!--
-**nespapu/nespapu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a software developer and IT teacher based in Spain, focused on **PHP**, **Java**, and **SQL**.  
+I enjoy building tools for learning and practicing, and I care deeply about **clean code**, **testing**, and writing maintainable systems.
 
-Here are some ideas to get you started:
+### 🔭 Currently working on
+- **OOPPS** – A web app to actively practice and memorize exam topics (PHP · MySQL · MVC · Front Controller)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💻 Tech stack
+- **Backend:** PHP, Java, SQL, MySQL/MariaDB
+- **Frontend:** HTML, CSS, Bootstrap
+- **Other:** Git, Linux, testing, MVC, Composer
+
+### 🌱 Right now
+- Improving architecture and refactoring OOPPS
+- Revisiting Java fundamentals and design patterns
+
+### 🌍 Open to
+- Fully remote roles across **Europe and the UK**
+
+### 📫 Connect
+- LinkedIn: https://www.linkedin.com/in/nestorpavonpuro/?locale=en_US
